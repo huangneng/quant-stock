@@ -13849,5 +13849,179 @@
         "conditions": {}
       }
     ]
+  },
+  "20261130": {
+    "scan_time": "2026-11-30 15:10:18",
+    "stocks": [
+      {
+        "code": "sz.301391",
+        "name": "卡莱特",
+        "price": 82.56,
+        "buy_price": 82.56,
+        "signal_type": "breakthrough",
+        "is_limit_up": true,
+        "pct_change": 20.0,
+        "amount": 1162000000.0,
+        "star": 5,
+        "score": 0.7027,
+        "conditions": {}
+      },
+      {
+        "code": "sz.301313",
+        "name": "凡拓数创",
+        "price": 96.11,
+        "buy_price": 96.11,
+        "signal_type": "breakthrough",
+        "is_limit_up": true,
+        "pct_change": 20.0,
+        "amount": 3578000000.0,
+        "star": 4,
+        "score": 0.6542,
+        "conditions": {}
+      },
+      {
+        "code": "sz.002242",
+        "name": "九阳股份",
+        "price": 46.37,
+        "buy_price": 46.37,
+        "signal_type": "breakthrough",
+        "is_limit_up": true,
+        "pct_change": 10.01,
+        "amount": 5006000000.0,
+        "star": 3,
+        "score": 0.5678,
+        "conditions": {}
+      },
+      {
+        "code": "sz.002651",
+        "name": "利君股份",
+        "price": 10.14,
+        "buy_price": 10.14,
+        "signal_type": "breakthrough",
+        "is_limit_up": false,
+        "pct_change": 6.07,
+        "amount": 1224000000.0,
+        "star": 3,
+        "score": 0.5591,
+        "conditions": {}
+      },
+      {
+        "code": "sz.300339",
+        "name": "润和软件",
+        "price": 41.63,
+        "buy_price": 41.63,
+        "signal_type": "breakthrough",
+        "is_limit_up": true,
+        "pct_change": 20.01,
+        "amount": 5283000000.0,
+        "star": 3,
+        "score": 0.5491,
+        "conditions": {}
+      },
+      {
+        "code": "sz.300703",
+        "name": "创源股份",
+        "price": 19.53,
+        "buy_price": 19.53,
+        "signal_type": "breakthrough",
+        "is_limit_up": false,
+        "pct_change": 13.22,
+        "amount": 1027000000.0,
+        "star": 2,
+        "score": 0.4715,
+        "conditions": {}
+      },
+      {
+        "code": "sh.600619",
+        "name": "海立股份",
+        "price": 15.92,
+        "buy_price": 15.92,
+        "signal_type": "breakthrough",
+        "is_limit_up": true,
+        "pct_change": 10.02,
+        "amount": 1141000000.0,
+        "star": 2,
+        "score": 0.4701,
+        "conditions": {}
+      },
+      {
+        "code": "sz.300324",
+        "name": "旋极信息",
+        "price": 6.7,
+        "buy_price": 6.7,
+        "signal_type": "gap",
+        "is_limit_up": false,
+        "pct_change": 10.74,
+        "amount": 4170000000.0000005,
+        "star": 2,
+        "score": 0.4591,
+        "conditions": {}
+      },
+      {
+        "code": "sh.603236",
+        "name": "移远通信",
+        "price": 94.22,
+        "buy_price": 94.22,
+        "signal_type": "breakthrough",
+        "is_limit_up": true,
+        "pct_change": 10.01,
+        "amount": 2476000000.0,
+        "star": 2,
+        "score": 0.4418,
+        "conditions": {}
+      },
+      {
+        "code": "sz.301575",
+        "name": "艾芬达",
+        "price": 37.36,
+        "buy_price": 37.36,
+        "signal_type": "breakthrough",
+        "is_limit_up": false,
+        "pct_change": 11.86,
+        "amount": 1179000000.0,
+        "star": 2,
+        "score": 0.4299,
+        "conditions": {}
+      },
+      {
+        "code": "sh.603960",
+        "name": "克来机电",
+        "price": 23.63,
+        "buy_price": 23.63,
+        "signal_type": "breakthrough",
+        "is_limit_up": false,
+        "pct_change": 4.98,
+        "amount": 1727000000.0,
+        "star": 2,
+        "score": 0.4004,
+        "conditions": {}
+      },
+      {
+        "code": "sz.301413",
+        "name": "安培龙",
+        "price": 106.49,
+        "buy_price": 106.49,
+        "signal_type": "breakthrough",
+        "is_limit_up": false,
+        "pct_change": 13.41,
+        "amount": 2453000000.0,
+        "star": 2,
+        "score": 0.377,
+        "conditions": {}
+      },
+      {
+        "code": "sz.002122",
+        "name": "汇洲智能",
+        "price": 4.35,
+        "buy_price": 4.35,
+        "signal_type": "breakthrough",
+        "is_limit_up": false,
+        "pct_change": 4.07,
+        "amount": 2477000000.0,
+        "star": 1,
+        "score": 0.301,
+        "conditions": {}
+      }
+    ]
   }
 }
