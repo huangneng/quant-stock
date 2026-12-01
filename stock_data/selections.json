@@ -14023,5 +14023,88 @@
         "conditions": {}
       }
     ]
+  },
+  "20261201": {
+    "scan_time": "2026-12-01 16:46:33",
+    "stocks": [
+      {
+        "code": "sz.301316",
+        "name": "慧博云通",
+        "price": 51.31,
+        "buy_price": 51.31,
+        "signal_type": "gap",
+        "is_limit_up": false,
+        "pct_change": 10.63,
+        "amount": 4368000000.0,
+        "star": 2,
+        "score": 0.3641,
+        "conditions": {}
+      },
+      {
+        "code": "sh.603236",
+        "name": "移远通信",
+        "price": 94.5,
+        "buy_price": 94.5,
+        "signal_type": "breakthrough",
+        "is_limit_up": false,
+        "pct_change": 0.3,
+        "amount": 3431000000.0,
+        "star": 1,
+        "score": 0.3205,
+        "conditions": {}
+      },
+      {
+        "code": "sz.002642",
+        "name": "荣联科技",
+        "price": 10.41,
+        "buy_price": 10.41,
+        "signal_type": "breakthrough",
+        "is_limit_up": false,
+        "pct_change": 3.27,
+        "amount": 2548000000.0,
+        "star": 1,
+        "score": 0.2582,
+        "conditions": {}
+      },
+      {
+        "code": "sz.002708",
+        "name": "光洋股份",
+        "price": 30.12,
+        "buy_price": 30.12,
+        "signal_type": "gap",
+        "is_limit_up": false,
+        "pct_change": 7.0,
+        "amount": 3704999999.9999995,
+        "star": 1,
+        "score": 0.2414,
+        "conditions": {}
+      },
+      {
+        "code": "sz.002164",
+        "name": "宁波东力",
+        "price": 26.06,
+        "buy_price": 26.06,
+        "signal_type": "breakthrough",
+        "is_limit_up": false,
+        "pct_change": 2.24,
+        "amount": 2858000000.0,
+        "star": 1,
+        "score": 0.2021,
+        "conditions": {}
+      },
+      {
+        "code": "sh.600410",
+        "name": "华胜天成",
+        "price": 23.8,
+        "buy_price": 23.8,
+        "signal_type": "breakthrough",
+        "is_limit_up": false,
+        "pct_change": 3.52,
+        "amount": 11846000000.0,
+        "star": 1,
+        "score": 0.1834,
+        "conditions": {}
+      }
+    ]
   }
 }
