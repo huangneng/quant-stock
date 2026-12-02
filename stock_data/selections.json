@@ -14106,5 +14106,127 @@
         "conditions": {}
       }
     ]
+  },
+  "20261202": {
+    "scan_time": "2026-12-02 15:12:54",
+    "stocks": [
+      {
+        "code": "sz.002197",
+        "name": "证通电子",
+        "price": 10.33,
+        "buy_price": 10.33,
+        "signal_type": "breakthrough",
+        "is_limit_up": true,
+        "pct_change": 10.01,
+        "amount": 2729000000.0,
+        "star": 5,
+        "score": 0.7839,
+        "conditions": {}
+      },
+      {
+        "code": "sz.300287",
+        "name": "飞利信",
+        "price": 4.74,
+        "buy_price": 4.74,
+        "signal_type": "breakthrough",
+        "is_limit_up": true,
+        "pct_change": 20.0,
+        "amount": 1297000000.0,
+        "star": 5,
+        "score": 0.7224,
+        "conditions": {}
+      },
+      {
+        "code": "sz.300369",
+        "name": "绿盟科技",
+        "price": 14.25,
+        "buy_price": 14.25,
+        "signal_type": "gap",
+        "is_limit_up": false,
+        "pct_change": 16.8,
+        "amount": 3203000000.0,
+        "star": 3,
+        "score": 0.5923,
+        "conditions": {}
+      },
+      {
+        "code": "sh.600410",
+        "name": "华胜天成",
+        "price": 26.18,
+        "buy_price": 26.18,
+        "signal_type": "breakthrough",
+        "is_limit_up": true,
+        "pct_change": 10.0,
+        "amount": 9599000000.0,
+        "star": 3,
+        "score": 0.5878,
+        "conditions": {}
+      },
+      {
+        "code": "sz.000716",
+        "name": "黑芝麻",
+        "price": 6.66,
+        "buy_price": 6.66,
+        "signal_type": "breakthrough",
+        "is_limit_up": true,
+        "pct_change": 10.08,
+        "amount": 1353000000.0,
+        "star": 3,
+        "score": 0.5571,
+        "conditions": {}
+      },
+      {
+        "code": "sz.002026",
+        "name": "山东威达",
+        "price": 14.2,
+        "buy_price": 14.2,
+        "signal_type": "breakthrough",
+        "is_limit_up": true,
+        "pct_change": 9.99,
+        "amount": 1155000000.0,
+        "star": 3,
+        "score": 0.5143,
+        "conditions": {}
+      },
+      {
+        "code": "sz.300339",
+        "name": "润和软件",
+        "price": 43.96,
+        "buy_price": 43.96,
+        "signal_type": "breakthrough",
+        "is_limit_up": false,
+        "pct_change": 10.7,
+        "amount": 6840000000.000001,
+        "star": 2,
+        "score": 0.4584,
+        "conditions": {}
+      },
+      {
+        "code": "sh.603009",
+        "name": "北特科技",
+        "price": 56.22,
+        "buy_price": 56.22,
+        "signal_type": "breakthrough",
+        "is_limit_up": false,
+        "pct_change": 2.87,
+        "amount": 1236000000.0,
+        "star": 2,
+        "score": 0.4012,
+        "conditions": {}
+      },
+      {
+        "code": "sz.000026",
+        "name": "飞亚达",
+        "price": 27.42,
+        "buy_price": 27.42,
+        "signal_type": "breakthrough",
+        "is_limit_up": false,
+        "pct_change": 3.63,
+        "amount": 1569000000.0,
+        "star": 1,
+        "score": 0.3431,
+        "conditions": {}
+      }
+    ]
   }
 }
