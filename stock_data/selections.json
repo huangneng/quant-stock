@@ -14228,5 +14228,127 @@
         "conditions": {}
       }
     ]
+  },
+  "20261203": {
+    "scan_time": "2026-12-03 15:10:19",
+    "stocks": [
+      {
+        "code": "sz.002265",
+        "name": "建设工业",
+        "price": 23.91,
+        "buy_price": 23.91,
+        "signal_type": "breakthrough",
+        "is_limit_up": true,
+        "pct_change": 9.98,
+        "amount": 1447000000.0,
+        "star": 5,
+        "score": 0.7334,
+        "conditions": {}
+      },
+      {
+        "code": "sz.002439",
+        "name": "启明星辰",
+        "price": 15.66,
+        "buy_price": 15.66,
+        "signal_type": "breakthrough",
+        "is_limit_up": false,
+        "pct_change": 6.46,
+        "amount": 2375000000.0,
+        "star": 3,
+        "score": 0.5729,
+        "conditions": {}
+      },
+      {
+        "code": "sz.000158",
+        "name": "常山北明",
+        "price": 22.36,
+        "buy_price": 22.36,
+        "signal_type": "breakthrough",
+        "is_limit_up": true,
+        "pct_change": 9.99,
+        "amount": 6444000000.0,
+        "star": 3,
+        "score": 0.5571,
+        "conditions": {}
+      },
+      {
+        "code": "sz.300579",
+        "name": "数字认证",
+        "price": 30.2,
+        "buy_price": 30.2,
+        "signal_type": "breakthrough",
+        "is_limit_up": false,
+        "pct_change": 16.02,
+        "amount": 1161000000.0,
+        "star": 3,
+        "score": 0.5409,
+        "conditions": {}
+      },
+      {
+        "code": "sz.002642",
+        "name": "荣联科技",
+        "price": 12.6,
+        "buy_price": 12.6,
+        "signal_type": "breakthrough",
+        "is_limit_up": true,
+        "pct_change": 10.04,
+        "amount": 1269000000.0,
+        "star": 3,
+        "score": 0.5396,
+        "conditions": {}
+      },
+      {
+        "code": "sz.002026",
+        "name": "山东威达",
+        "price": 14.62,
+        "buy_price": 14.62,
+        "signal_type": "breakthrough",
+        "is_limit_up": false,
+        "pct_change": 2.96,
+        "amount": 1059000000.0,
+        "star": 2,
+        "score": 0.3705,
+        "conditions": {}
+      },
+      {
+        "code": "sz.300541",
+        "name": "先进数通",
+        "price": 11.62,
+        "buy_price": 11.62,
+        "signal_type": "breakthrough",
+        "is_limit_up": false,
+        "pct_change": 2.47,
+        "amount": 1021000000.0000001,
+        "star": 1,
+        "score": 0.2784,
+        "conditions": {}
+      },
+      {
+        "code": "sh.600839",
+        "name": "四川长虹",
+        "price": 7.82,
+        "buy_price": 7.82,
+        "signal_type": "breakthrough",
+        "is_limit_up": false,
+        "pct_change": 2.76,
+        "amount": 5574000000.0,
+        "star": 1,
+        "score": 0.2647,
+        "conditions": {}
+      },
+      {
+        "code": "sz.000716",
+        "name": "黑芝麻",
+        "price": 6.77,
+        "buy_price": 6.77,
+        "signal_type": "breakthrough",
+        "is_limit_up": false,
+        "pct_change": 1.65,
+        "amount": 1684000000.0,
+        "star": 1,
+        "score": 0.248,
+        "conditions": {}
+      }
+    ]
   }
 }
