@@ -14350,5 +14350,114 @@
         "conditions": {}
       }
     ]
+  },
+  "20261204": {
+    "scan_time": "2026-12-04 15:10:20",
+    "stocks": [
+      {
+        "code": "sz.300366",
+        "name": "创意信息",
+        "price": 8.28,
+        "buy_price": 8.28,
+        "signal_type": "breakthrough",
+        "is_limit_up": true,
+        "pct_change": 20.0,
+        "amount": 1424000000.0,
+        "star": 5,
+        "score": 0.7688,
+        "conditions": {}
+      },
+      {
+        "code": "sz.002026",
+        "name": "山东威达",
+        "price": 16.08,
+        "buy_price": 16.08,
+        "signal_type": "breakthrough",
+        "is_limit_up": true,
+        "pct_change": 9.99,
+        "amount": 1213000000.0,
+        "star": 5,
+        "score": 0.7398,
+        "conditions": {}
+      },
+      {
+        "code": "sh.600839",
+        "name": "四川长虹",
+        "price": 8.6,
+        "buy_price": 8.6,
+        "signal_type": "breakthrough",
+        "is_limit_up": true,
+        "pct_change": 9.97,
+        "amount": 6215000000.0,
+        "star": 5,
+        "score": 0.7359,
+        "conditions": {}
+      },
+      {
+        "code": "sh.688489",
+        "name": "三未信安",
+        "price": 49.61,
+        "buy_price": 49.61,
+        "signal_type": "breakthrough",
+        "is_limit_up": true,
+        "pct_change": 20.0,
+        "amount": 1297000000.0,
+        "star": 4,
+        "score": 0.6332,
+        "conditions": {}
+      },
+      {
+        "code": "sh.600410",
+        "name": "华胜天成",
+        "price": 27.5,
+        "buy_price": 27.5,
+        "signal_type": "breakthrough",
+        "is_limit_up": true,
+        "pct_change": 10.0,
+        "amount": 11493000000.0,
+        "star": 3,
+        "score": 0.5974,
+        "conditions": {}
+      },
+      {
+        "code": "sz.002642",
+        "name": "荣联科技",
+        "price": 13.77,
+        "buy_price": 13.77,
+        "signal_type": "breakthrough",
+        "is_limit_up": false,
+        "pct_change": 9.29,
+        "amount": 4051000000.0,
+        "star": 3,
+        "score": 0.5595,
+        "conditions": {}
+      },
+      {
+        "code": "sz.000158",
+        "name": "常山北明",
+        "price": 24.19,
+        "buy_price": 24.19,
+        "signal_type": "gap",
+        "is_limit_up": false,
+        "pct_change": 8.18,
+        "amount": 12090000000.0,
+        "star": 3,
+        "score": 0.5511,
+        "conditions": {}
+      },
+      {
+        "code": "sz.002226",
+        "name": "江南化工",
+        "price": 7.46,
+        "buy_price": 7.46,
+        "signal_type": "one_word",
+        "is_limit_up": true,
+        "pct_change": 10.03,
+        "amount": 1423000000.0,
+        "star": 2,
+        "score": 0.4723,
+        "conditions": {}
+      }
+    ]
   }
 }
