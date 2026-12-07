@@ -14459,5 +14459,75 @@
         "conditions": {}
       }
     ]
+  },
+  "20261207": {
+    "scan_time": "2026-12-07 15:15:45",
+    "stocks": [
+      {
+        "code": "sz.000536",
+        "name": "华映科技",
+        "price": 4.37,
+        "buy_price": 4.37,
+        "signal_type": "breakthrough",
+        "is_limit_up": true,
+        "pct_change": 10.08,
+        "amount": 1417000000.0,
+        "star": 3,
+        "score": 0.5571,
+        "conditions": {}
+      },
+      {
+        "code": "sz.002268",
+        "name": "电科网安",
+        "price": 18.6,
+        "buy_price": 18.6,
+        "signal_type": "breakthrough",
+        "is_limit_up": true,
+        "pct_change": 9.99,
+        "amount": 2989000000.0,
+        "star": 3,
+        "score": 0.5547,
+        "conditions": {}
+      },
+      {
+        "code": "sh.600839",
+        "name": "四川长虹",
+        "price": 9.26,
+        "buy_price": 9.26,
+        "signal_type": "gap",
+        "is_limit_up": false,
+        "pct_change": 7.67,
+        "amount": 8406000000.0,
+        "star": 2,
+        "score": 0.488,
+        "conditions": {}
+      },
+      {
+        "code": "sh.600410",
+        "name": "华胜天成",
+        "price": 28.49,
+        "buy_price": 28.49,
+        "signal_type": "breakthrough",
+        "is_limit_up": false,
+        "pct_change": 3.6,
+        "amount": 12650000000.0,
+        "star": 2,
+        "score": 0.4174,
+        "conditions": {}
+      },
+      {
+        "code": "sz.002086",
+        "name": "东方海洋",
+        "price": 5.31,
+        "buy_price": 5.31,
+        "signal_type": "gap",
+        "is_limit_up": false,
+        "pct_change": 8.15,
+        "amount": 4505000000.0,
+        "star": 2,
+        "score": 0.4032,
+        "conditions": {}
+      }
+    ]
   }
 }
