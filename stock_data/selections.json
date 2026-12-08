@@ -11160,25 +11160,11 @@
     ]
   },
   "20261008": {
-    "scan_time": "2026-10-16 15:59:48",
-    "stocks": [
-      {
-        "code": "sz.301190",
-        "name": "善水科技",
-        "price": 39.52,
-        "buy_price": 39.52,
-        "signal_type": "gap",
-        "is_limit_up": false,
-        "pct_change": 9.99,
-        "amount": 1366000000.0,
-        "star": 2,
-        "score": 0.4728,
-        "conditions": {}
-      }
-    ]
+    "scan_time": "2026-12-08 11:34:09",
+    "stocks": []
   },
   "20261009": {
-    "scan_time": "2026-10-16 16:00:10",
+    "scan_time": "2026-12-08 11:34:17",
     "stocks": [
       {
         "code": "sz.002242",
@@ -11192,90 +11178,12 @@
         "star": 4,
         "score": 0.6315,
         "conditions": {}
-      },
-      {
-        "code": "sz.300369",
-        "name": "绿盟科技",
-        "price": 10.43,
-        "buy_price": 10.43,
-        "signal_type": "breakthrough",
-        "is_limit_up": true,
-        "pct_change": 20.02,
-        "amount": 1007000000.0,
-        "star": 3,
-        "score": 0.5952,
-        "conditions": {}
-      },
-      {
-        "code": "sz.301190",
-        "name": "善水科技",
-        "price": 43.99,
-        "buy_price": 43.99,
-        "signal_type": "gap",
-        "is_limit_up": false,
-        "pct_change": 11.31,
-        "amount": 1041000000.0,
-        "star": 3,
-        "score": 0.5771,
-        "conditions": {}
-      },
-      {
-        "code": "sz.301218",
-        "name": "华是科技",
-        "price": 75.72,
-        "buy_price": 75.72,
-        "signal_type": "breakthrough",
-        "is_limit_up": false,
-        "pct_change": 11.35,
-        "amount": 1408000000.0,
-        "star": 2,
-        "score": 0.3582,
-        "conditions": {}
       }
     ]
   },
   "20261012": {
-    "scan_time": "2026-10-16 16:00:28",
+    "scan_time": "2026-12-08 11:34:25",
     "stocks": [
-      {
-        "code": "sh.601811",
-        "name": "新华文轩",
-        "price": 23.0,
-        "buy_price": 23.0,
-        "signal_type": "breakthrough",
-        "is_limit_up": true,
-        "pct_change": 10.0,
-        "amount": 1265000000.0,
-        "star": 4,
-        "score": 0.6507,
-        "conditions": {}
-      },
-      {
-        "code": "sh.600241",
-        "name": "时代万恒",
-        "price": 12.94,
-        "buy_price": 12.94,
-        "signal_type": "breakthrough",
-        "is_limit_up": true,
-        "pct_change": 10.03,
-        "amount": 1199000000.0,
-        "star": 3,
-        "score": 0.5736,
-        "conditions": {}
-      },
-      {
-        "code": "sh.600812",
-        "name": "华北制药",
-        "price": 6.63,
-        "buy_price": 6.63,
-        "signal_type": "breakthrough",
-        "is_limit_up": true,
-        "pct_change": 9.95,
-        "amount": 1002000000.0,
-        "star": 3,
-        "score": 0.5357,
-        "conditions": {}
-      },
       {
         "code": "sz.002242",
         "name": "九阳股份",
@@ -11303,32 +11211,6 @@
         "conditions": {}
       },
       {
-        "code": "sz.300006",
-        "name": "莱美药业",
-        "price": 6.56,
-        "buy_price": 6.56,
-        "signal_type": "breakthrough",
-        "is_limit_up": true,
-        "pct_change": 19.93,
-        "amount": 1334000000.0,
-        "star": 3,
-        "score": 0.5054,
-        "conditions": {}
-      },
-      {
-        "code": "sh.600621",
-        "name": "华鑫股份",
-        "price": 14.76,
-        "buy_price": 14.76,
-        "signal_type": "breakthrough",
-        "is_limit_up": false,
-        "pct_change": 1.93,
-        "amount": 1150000000.0,
-        "star": 2,
-        "score": 0.4058,
-        "conditions": {}
-      },
-      {
         "code": "sz.300369",
         "name": "绿盟科技",
         "price": 11.13,
@@ -11353,24 +11235,11 @@
         "star": 1,
         "score": 0.3082,
         "conditions": {}
-      },
-      {
-        "code": "sz.002912",
-        "name": "中新赛克",
-        "price": 29.83,
-        "buy_price": 29.83,
-        "signal_type": "breakthrough",
-        "is_limit_up": false,
-        "pct_change": 4.48,
-        "amount": 1065000000.0,
-        "star": 1,
-        "score": 0.1741,
-        "conditions": {}
       }
     ]
   },
   "20261013": {
-    "scan_time": "2026-10-16 16:02:20",
+    "scan_time": "2026-12-08 11:35:28",
     "stocks": [
       {
         "code": "sz.002242",
@@ -11386,32 +11255,6 @@
         "conditions": {}
       },
       {
-        "code": "sh.603980",
-        "name": "吉华集团",
-        "price": 10.67,
-        "buy_price": 10.67,
-        "signal_type": "breakthrough",
-        "is_limit_up": true,
-        "pct_change": 10.0,
-        "amount": 1011999999.9999999,
-        "star": 4,
-        "score": 0.6665,
-        "conditions": {}
-      },
-      {
-        "code": "sh.603099",
-        "name": "长白山",
-        "price": 45.85,
-        "buy_price": 45.85,
-        "signal_type": "breakthrough",
-        "is_limit_up": true,
-        "pct_change": 10.0,
-        "amount": 1065000000.0,
-        "star": 4,
-        "score": 0.6262,
-        "conditions": {}
-      },
-      {
         "code": "sh.600693",
         "name": "东百集团",
         "price": 12.3,
@@ -11422,32 +11265,6 @@
         "amount": 2057999999.9999998,
         "star": 2,
         "score": 0.4249,
-        "conditions": {}
-      },
-      {
-        "code": "sh.605577",
-        "name": "龙版传媒",
-        "price": 19.6,
-        "buy_price": 19.6,
-        "signal_type": "breakthrough",
-        "is_limit_up": true,
-        "pct_change": 9.99,
-        "amount": 1116000000.0,
-        "star": 2,
-        "score": 0.3737,
-        "conditions": {}
-      },
-      {
-        "code": "sh.601595",
-        "name": "上海电影",
-        "price": 27.56,
-        "buy_price": 27.56,
-        "signal_type": "breakthrough",
-        "is_limit_up": false,
-        "pct_change": 1.29,
-        "amount": 1014000000.0,
-        "star": 1,
-        "score": 0.2622,
         "conditions": {}
       },
       {
@@ -11466,34 +11283,8 @@
     ]
   },
   "20261014": {
-    "scan_time": "2026-10-16 16:03:56",
+    "scan_time": "2026-12-08 11:36:22",
     "stocks": [
-      {
-        "code": "sz.300299",
-        "name": "富春股份",
-        "price": 6.88,
-        "buy_price": 6.88,
-        "signal_type": "breakthrough",
-        "is_limit_up": true,
-        "pct_change": 20.07,
-        "amount": 1229000000.0,
-        "star": 5,
-        "score": 0.7714,
-        "conditions": {}
-      },
-      {
-        "code": "sz.300006",
-        "name": "莱美药业",
-        "price": 7.9,
-        "buy_price": 7.9,
-        "signal_type": "breakthrough",
-        "is_limit_up": true,
-        "pct_change": 20.06,
-        "amount": 1284000000.0,
-        "star": 5,
-        "score": 0.7537,
-        "conditions": {}
-      },
       {
         "code": "sh.603533",
         "name": "掌阅科技",
@@ -11505,45 +11296,6 @@
         "amount": 1932999999.9999998,
         "star": 5,
         "score": 0.7098,
-        "conditions": {}
-      },
-      {
-        "code": "sz.301052",
-        "name": "果麦文化",
-        "price": 34.06,
-        "buy_price": 34.06,
-        "signal_type": "breakthrough",
-        "is_limit_up": false,
-        "pct_change": 14.49,
-        "amount": 1193000000.0,
-        "star": 2,
-        "score": 0.4748,
-        "conditions": {}
-      },
-      {
-        "code": "sz.300107",
-        "name": "建新股份",
-        "price": 9.02,
-        "buy_price": 9.02,
-        "signal_type": "breakthrough",
-        "is_limit_up": false,
-        "pct_change": 4.52,
-        "amount": 1152000000.0,
-        "star": 1,
-        "score": 0.3047,
-        "conditions": {}
-      },
-      {
-        "code": "sh.600593",
-        "name": "大连圣亚",
-        "price": 53.1,
-        "buy_price": 53.1,
-        "signal_type": "gap",
-        "is_limit_up": false,
-        "pct_change": 6.56,
-        "amount": 1002999999.9999999,
-        "star": 1,
-        "score": 0.2926,
         "conditions": {}
       },
       {
@@ -11562,7 +11314,7 @@
     ]
   },
   "20261015": {
-    "scan_time": "2026-10-16 16:04:12",
+    "scan_time": "2026-12-08 11:36:30",
     "stocks": [
       {
         "code": "sh.601811",
@@ -11578,19 +11330,6 @@
         "conditions": {}
       },
       {
-        "code": "sh.605058",
-        "name": "澳弘电子",
-        "price": 70.49,
-        "buy_price": 70.49,
-        "signal_type": "breakthrough",
-        "is_limit_up": true,
-        "pct_change": 10.0,
-        "amount": 1489000000.0,
-        "star": 4,
-        "score": 0.6546,
-        "conditions": {}
-      },
-      {
         "code": "sz.000530",
         "name": "冰山冷热",
         "price": 6.93,
@@ -11601,19 +11340,6 @@
         "amount": 1697000000.0,
         "star": 3,
         "score": 0.5133,
-        "conditions": {}
-      },
-      {
-        "code": "sh.603096",
-        "name": "新经典",
-        "price": 23.25,
-        "buy_price": 23.25,
-        "signal_type": "breakthrough",
-        "is_limit_up": false,
-        "pct_change": 0.78,
-        "amount": 1002000000.0,
-        "star": 2,
-        "score": 0.4337,
         "conditions": {}
       },
       {
@@ -11632,21 +11358,8 @@
     ]
   },
   "20261016": {
-    "scan_time": "2026-10-16 16:04:28",
+    "scan_time": "2026-12-08 11:36:38",
     "stocks": [
-      {
-        "code": "sz.000530",
-        "name": "冰山冷热",
-        "price": 7.62,
-        "buy_price": 7.62,
-        "signal_type": "breakthrough",
-        "is_limit_up": true,
-        "pct_change": 9.96,
-        "amount": 1397000000.0,
-        "star": 5,
-        "score": 0.7688,
-        "conditions": {}
-      },
       {
         "code": "sz.300006",
         "name": "莱美药业",
@@ -11674,19 +11387,6 @@
         "conditions": {}
       },
       {
-        "code": "sz.300111",
-        "name": "向日葵",
-        "price": 4.03,
-        "buy_price": 4.03,
-        "signal_type": "breakthrough",
-        "is_limit_up": false,
-        "pct_change": 8.63,
-        "amount": 1412000000.0,
-        "star": 2,
-        "score": 0.457,
-        "conditions": {}
-      },
-      {
         "code": "sz.002343",
         "name": "慈文传媒",
         "price": 9.33,
@@ -11702,7 +11402,7 @@
     ]
   },
   "20261019": {
-    "scan_time": "2026-10-19 15:10:24",
+    "scan_time": "2026-12-08 11:36:46",
     "stocks": [
       {
         "code": "sz.002343",
@@ -11744,19 +11444,6 @@
         "conditions": {}
       },
       {
-        "code": "sz.301190",
-        "name": "善水科技",
-        "price": 53.8,
-        "buy_price": 53.8,
-        "signal_type": "breakthrough",
-        "is_limit_up": false,
-        "pct_change": 15.97,
-        "amount": 1142000000.0,
-        "star": 2,
-        "score": 0.4839,
-        "conditions": {}
-      },
-      {
         "code": "sz.000530",
         "name": "冰山冷热",
         "price": 7.8,
@@ -11772,7 +11459,7 @@
     ]
   },
   "20261020": {
-    "scan_time": "2026-10-20 16:21:50",
+    "scan_time": "2026-12-08 11:37:43",
     "stocks": [
       {
         "code": "sz.002242",
@@ -11799,24 +11486,11 @@
         "star": 3,
         "score": 0.5623,
         "conditions": {}
-      },
-      {
-        "code": "sz.003029",
-        "name": "吉大正元",
-        "price": 26.61,
-        "buy_price": 26.61,
-        "signal_type": "breakthrough",
-        "is_limit_up": true,
-        "pct_change": 10.0,
-        "amount": 1124000000.0,
-        "star": 2,
-        "score": 0.4897,
-        "conditions": {}
       }
     ]
   },
   "20261021": {
-    "scan_time": "2026-10-21 16:55:54",
+    "scan_time": "2026-12-08 11:41:40",
     "stocks": [
       {
         "code": "sh.603236",
@@ -11886,7 +11560,7 @@
     ]
   },
   "20261022": {
-    "scan_time": "2026-10-22 15:10:21",
+    "scan_time": "2026-12-08 11:42:02",
     "stocks": [
       {
         "code": "sz.000530",
@@ -11900,24 +11574,11 @@
         "star": 5,
         "score": 0.6901,
         "conditions": {}
-      },
-      {
-        "code": "sz.002724",
-        "name": "海洋王",
-        "price": 11.21,
-        "buy_price": 11.21,
-        "signal_type": "breakthrough",
-        "is_limit_up": true,
-        "pct_change": 10.01,
-        "amount": 1271000000.0,
-        "star": 3,
-        "score": 0.5161,
-        "conditions": {}
       }
     ]
   },
   "20261023": {
-    "scan_time": "2026-10-23 15:10:55",
+    "scan_time": "2026-12-08 11:42:11",
     "stocks": [
       {
         "code": "sh.603278",
@@ -11930,19 +11591,6 @@
         "amount": 1664000000.0,
         "star": 5,
         "score": 0.7926,
-        "conditions": {}
-      },
-      {
-        "code": "sz.300307",
-        "name": "慈星股份",
-        "price": 8.94,
-        "buy_price": 8.94,
-        "signal_type": "breakthrough",
-        "is_limit_up": true,
-        "pct_change": 20.0,
-        "amount": 1064000000.0,
-        "star": 5,
-        "score": 0.7672,
         "conditions": {}
       },
       {
@@ -12000,7 +11648,7 @@
     ]
   },
   "20261026": {
-    "scan_time": "2026-10-26 15:10:43",
+    "scan_time": "2026-12-08 11:42:21",
     "stocks": [
       {
         "code": "sh.603278",
@@ -12016,19 +11664,6 @@
         "conditions": {}
       },
       {
-        "code": "sz.000678",
-        "name": "襄阳轴承",
-        "price": 14.55,
-        "buy_price": 14.55,
-        "signal_type": "breakthrough",
-        "is_limit_up": true,
-        "pct_change": 9.98,
-        "amount": 1275000000.0,
-        "star": 3,
-        "score": 0.5023,
-        "conditions": {}
-      },
-      {
         "code": "sz.300307",
         "name": "慈星股份",
         "price": 9.37,
@@ -12039,19 +11674,6 @@
         "amount": 1698999999.9999998,
         "star": 2,
         "score": 0.3676,
-        "conditions": {}
-      },
-      {
-        "code": "sh.688071",
-        "name": "华依科技",
-        "price": 53.14,
-        "buy_price": 53.14,
-        "signal_type": "gap",
-        "is_limit_up": false,
-        "pct_change": 11.83,
-        "amount": 1376000000.0,
-        "star": 1,
-        "score": 0.2795,
         "conditions": {}
       },
       {
@@ -12070,7 +11692,7 @@
     ]
   },
   "20261027": {
-    "scan_time": "2026-10-27 15:12:17",
+    "scan_time": "2026-12-08 11:44:37",
     "stocks": [
       {
         "code": "sz.002724",
@@ -12083,19 +11705,6 @@
         "amount": 2089999999.9999998,
         "star": 5,
         "score": 0.728,
-        "conditions": {}
-      },
-      {
-        "code": "sz.000678",
-        "name": "襄阳轴承",
-        "price": 16.01,
-        "buy_price": 16.01,
-        "signal_type": "breakthrough",
-        "is_limit_up": true,
-        "pct_change": 10.03,
-        "amount": 1492000000.0,
-        "star": 3,
-        "score": 0.558,
         "conditions": {}
       },
       {
@@ -12114,7 +11723,7 @@
     ]
   },
   "20261028": {
-    "scan_time": "2026-10-28 15:24:26",
+    "scan_time": "2026-12-08 11:47:10",
     "stocks": [
       {
         "code": "sh.603337",
@@ -12169,49 +11778,10 @@
         "conditions": {}
       },
       {
-        "code": "sh.603626",
-        "name": "科森科技",
-        "price": 27.83,
-        "buy_price": 27.83,
-        "signal_type": "breakthrough",
-        "is_limit_up": true,
-        "pct_change": 10.0,
-        "amount": 1409000000.0,
-        "star": 3,
-        "score": 0.5613,
-        "conditions": {}
-      },
-      {
-        "code": "sz.301428",
-        "name": "世纪恒通",
-        "price": 42.71,
-        "buy_price": 42.71,
-        "signal_type": "breakthrough",
-        "is_limit_up": false,
-        "pct_change": 14.01,
-        "amount": 1485000000.0,
-        "star": 2,
-        "score": 0.4669,
-        "conditions": {}
-      },
-      {
-        "code": "sz.301529",
-        "name": "福赛科技",
-        "price": 169.0,
-        "buy_price": 169.0,
-        "signal_type": "breakthrough",
-        "is_limit_up": false,
-        "pct_change": 14.82,
-        "amount": 1311000000.0,
-        "star": 2,
-        "score": 0.3784,
-        "conditions": {}
-      },
-      {
         "code": "sz.301550",
         "name": "斯菱智驱",
-        "price": 133.39,
-        "buy_price": 133.39,
+        "price": 133.32,
+        "buy_price": 133.32,
         "signal_type": "breakthrough",
         "is_limit_up": false,
         "pct_change": 13.81,
@@ -12223,8 +11793,8 @@
       {
         "code": "sh.600838",
         "name": "上海九百",
-        "price": 13.99,
-        "buy_price": 13.99,
+        "price": 13.96,
+        "buy_price": 13.96,
         "signal_type": "gap",
         "is_limit_up": false,
         "pct_change": 5.11,
@@ -14526,6 +14096,76 @@
         "amount": 4505000000.0,
         "star": 2,
         "score": 0.4032,
+        "conditions": {}
+      }
+    ]
+  },
+  "20261208": {
+    "scan_time": "2026-12-08 15:17:38",
+    "stocks": [
+      {
+        "code": "sz.002268",
+        "name": "电科网安",
+        "price": 20.46,
+        "buy_price": 20.46,
+        "signal_type": "breakthrough",
+        "is_limit_up": true,
+        "pct_change": 10.0,
+        "amount": 3127000000.0,
+        "star": 5,
+        "score": 0.7621,
+        "conditions": {}
+      },
+      {
+        "code": "sz.000536",
+        "name": "华映科技",
+        "price": 4.49,
+        "buy_price": 4.49,
+        "signal_type": "breakthrough",
+        "is_limit_up": false,
+        "pct_change": 2.75,
+        "amount": 2472000000.0,
+        "star": 2,
+        "score": 0.4825,
+        "conditions": {}
+      },
+      {
+        "code": "sh.603232",
+        "name": "格尔软件",
+        "price": 21.86,
+        "buy_price": 21.86,
+        "signal_type": "breakthrough",
+        "is_limit_up": false,
+        "pct_change": 2.58,
+        "amount": 1809000000.0,
+        "star": 2,
+        "score": 0.4718,
+        "conditions": {}
+      },
+      {
+        "code": "sz.002086",
+        "name": "东方海洋",
+        "price": 5.84,
+        "buy_price": 5.84,
+        "signal_type": "breakthrough",
+        "is_limit_up": true,
+        "pct_change": 9.98,
+        "amount": 2994000000.0,
+        "star": 2,
+        "score": 0.4484,
+        "conditions": {}
+      },
+      {
+        "code": "sz.000555",
+        "name": "神州信息",
+        "price": 13.42,
+        "buy_price": 13.42,
+        "signal_type": "breakthrough",
+        "is_limit_up": false,
+        "pct_change": 3.39,
+        "amount": 2521000000.0,
+        "star": 2,
+        "score": 0.4145,
         "conditions": {}
       }
     ]
