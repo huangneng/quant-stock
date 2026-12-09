@@ -14169,5 +14169,101 @@
         "conditions": {}
       }
     ]
+  },
+  "20261209": {
+    "scan_time": "2026-12-09 15:11:26",
+    "stocks": [
+      {
+        "code": "sz.000555",
+        "name": "神州信息",
+        "price": 14.76,
+        "buy_price": 14.76,
+        "signal_type": "breakthrough",
+        "is_limit_up": true,
+        "pct_change": 9.99,
+        "amount": 2801000000.0,
+        "star": 5,
+        "score": 0.7688,
+        "conditions": {}
+      },
+      {
+        "code": "sz.002268",
+        "name": "电科网安",
+        "price": 22.51,
+        "buy_price": 22.51,
+        "signal_type": "breakthrough",
+        "is_limit_up": true,
+        "pct_change": 10.02,
+        "amount": 4093000000.0,
+        "star": 4,
+        "score": 0.6552,
+        "conditions": {}
+      },
+      {
+        "code": "sz.002164",
+        "name": "宁波东力",
+        "price": 27.59,
+        "buy_price": 27.59,
+        "signal_type": "breakthrough",
+        "is_limit_up": true,
+        "pct_change": 10.01,
+        "amount": 2289000000.0,
+        "star": 4,
+        "score": 0.6343,
+        "conditions": {}
+      },
+      {
+        "code": "sz.000521",
+        "name": "长虹美菱",
+        "price": 6.68,
+        "buy_price": 6.68,
+        "signal_type": "breakthrough",
+        "is_limit_up": true,
+        "pct_change": 10.05,
+        "amount": 2030999999.9999998,
+        "star": 3,
+        "score": 0.542,
+        "conditions": {}
+      },
+      {
+        "code": "sz.301316",
+        "name": "慧博云通",
+        "price": 58.9,
+        "buy_price": 58.9,
+        "signal_type": "gap",
+        "is_limit_up": false,
+        "pct_change": 12.0,
+        "amount": 3940000000.0,
+        "star": 3,
+        "score": 0.5255,
+        "conditions": {}
+      },
+      {
+        "code": "sz.002086",
+        "name": "东方海洋",
+        "price": 6.19,
+        "buy_price": 6.19,
+        "signal_type": "gap",
+        "is_limit_up": false,
+        "pct_change": 5.99,
+        "amount": 4456000000.0,
+        "star": 2,
+        "score": 0.3975,
+        "conditions": {}
+      },
+      {
+        "code": "sh.603009",
+        "name": "北特科技",
+        "price": 69.67,
+        "buy_price": 69.67,
+        "signal_type": "breakthrough",
+        "is_limit_up": false,
+        "pct_change": 2.99,
+        "amount": 2039999999.9999998,
+        "star": 1,
+        "score": 0.3185,
+        "conditions": {}
+      }
+    ]
   }
 }
