@@ -14265,5 +14265,88 @@
         "conditions": {}
       }
     ]
+  },
+  "20261210": {
+    "scan_time": "2026-12-10 15:11:55",
+    "stocks": [
+      {
+        "code": "sz.002642",
+        "name": "荣联科技",
+        "price": 14.01,
+        "buy_price": 14.01,
+        "signal_type": "breakthrough",
+        "is_limit_up": true,
+        "pct_change": 9.97,
+        "amount": 4423000000.0,
+        "star": 4,
+        "score": 0.6778,
+        "conditions": {}
+      },
+      {
+        "code": "sz.301316",
+        "name": "慧博云通",
+        "price": 66.2,
+        "buy_price": 66.2,
+        "signal_type": "breakthrough",
+        "is_limit_up": false,
+        "pct_change": 12.39,
+        "amount": 3996000000.0,
+        "star": 4,
+        "score": 0.6531,
+        "conditions": {}
+      },
+      {
+        "code": "sz.000555",
+        "name": "神州信息",
+        "price": 15.21,
+        "buy_price": 15.21,
+        "signal_type": "breakthrough",
+        "is_limit_up": false,
+        "pct_change": 3.05,
+        "amount": 2875000000.0,
+        "star": 3,
+        "score": 0.6005,
+        "conditions": {}
+      },
+      {
+        "code": "sh.600198",
+        "name": "大唐电信",
+        "price": 8.93,
+        "buy_price": 8.93,
+        "signal_type": "breakthrough",
+        "is_limit_up": false,
+        "pct_change": 8.11,
+        "amount": 1943000000.0,
+        "star": 3,
+        "score": 0.5617,
+        "conditions": {}
+      },
+      {
+        "code": "sh.603662",
+        "name": "柯力传感",
+        "price": 60.24,
+        "buy_price": 60.24,
+        "signal_type": "breakthrough",
+        "is_limit_up": true,
+        "pct_change": 10.01,
+        "amount": 1543000000.0,
+        "star": 3,
+        "score": 0.5086,
+        "conditions": {}
+      },
+      {
+        "code": "sz.002268",
+        "name": "电科网安",
+        "price": 23.4,
+        "buy_price": 23.4,
+        "signal_type": "breakthrough",
+        "is_limit_up": false,
+        "pct_change": 3.95,
+        "amount": 4072000000.0,
+        "star": 3,
+        "score": 0.4967,
+        "conditions": {}
+      }
+    ]
   }
 }
