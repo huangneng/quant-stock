@@ -14348,5 +14348,75 @@
         "conditions": {}
       }
     ]
+  },
+  "20261211": {
+    "scan_time": "2026-12-11 15:11:36",
+    "stocks": [
+      {
+        "code": "sz.000521",
+        "name": "长虹美菱",
+        "price": 7.0,
+        "buy_price": 7.0,
+        "signal_type": "breakthrough",
+        "is_limit_up": true,
+        "pct_change": 10.06,
+        "amount": 1757999999.9999998,
+        "star": 4,
+        "score": 0.631,
+        "conditions": {}
+      },
+      {
+        "code": "sh.603662",
+        "name": "柯力传感",
+        "price": 62.78,
+        "buy_price": 62.78,
+        "signal_type": "breakthrough",
+        "is_limit_up": false,
+        "pct_change": 4.22,
+        "amount": 1705999999.9999998,
+        "star": 3,
+        "score": 0.5671,
+        "conditions": {}
+      },
+      {
+        "code": "sz.002268",
+        "name": "电科网安",
+        "price": 24.58,
+        "buy_price": 24.58,
+        "signal_type": "gap",
+        "is_limit_up": false,
+        "pct_change": 5.04,
+        "amount": 3188000000.0,
+        "star": 2,
+        "score": 0.4854,
+        "conditions": {}
+      },
+      {
+        "code": "sz.002685",
+        "name": "华东重机",
+        "price": 9.75,
+        "buy_price": 9.75,
+        "signal_type": "breakthrough",
+        "is_limit_up": false,
+        "pct_change": 4.28,
+        "amount": 4932000000.0,
+        "star": 1,
+        "score": 0.2535,
+        "conditions": {}
+      },
+      {
+        "code": "sz.002642",
+        "name": "荣联科技",
+        "price": 14.22,
+        "buy_price": 14.22,
+        "signal_type": "breakthrough",
+        "is_limit_up": false,
+        "pct_change": 1.5,
+        "amount": 4511000000.0,
+        "star": 1,
+        "score": 0.2067,
+        "conditions": {}
+      }
+    ]
   }
 }
