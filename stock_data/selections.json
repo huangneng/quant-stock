@@ -14418,5 +14418,75 @@
         "conditions": {}
       }
     ]
+  },
+  "20261214": {
+    "scan_time": "2026-12-14 15:10:36",
+    "stocks": [
+      {
+        "code": "sz.002467",
+        "name": "二六三",
+        "price": 5.79,
+        "buy_price": 5.79,
+        "signal_type": "breakthrough",
+        "is_limit_up": true,
+        "pct_change": 10.08,
+        "amount": 1727000000.0,
+        "star": 5,
+        "score": 0.7552,
+        "conditions": {}
+      },
+      {
+        "code": "sz.000721",
+        "name": "西安饮食",
+        "price": 10.05,
+        "buy_price": 10.05,
+        "signal_type": "breakthrough",
+        "is_limit_up": true,
+        "pct_change": 9.96,
+        "amount": 1623000000.0,
+        "star": 3,
+        "score": 0.5385,
+        "conditions": {}
+      },
+      {
+        "code": "sh.603667",
+        "name": "五洲新春",
+        "price": 61.04,
+        "buy_price": 61.04,
+        "signal_type": "breakthrough",
+        "is_limit_up": true,
+        "pct_change": 10.0,
+        "amount": 2891000000.0,
+        "star": 3,
+        "score": 0.5145,
+        "conditions": {}
+      },
+      {
+        "code": "sz.002685",
+        "name": "华东重机",
+        "price": 10.29,
+        "buy_price": 10.29,
+        "signal_type": "gap",
+        "is_limit_up": false,
+        "pct_change": 5.54,
+        "amount": 4295000000.0,
+        "star": 1,
+        "score": 0.31,
+        "conditions": {}
+      },
+      {
+        "code": "sz.000888",
+        "name": "峨眉山Ａ",
+        "price": 15.04,
+        "buy_price": 15.04,
+        "signal_type": "breakthrough",
+        "is_limit_up": false,
+        "pct_change": 4.3,
+        "amount": 2581000000.0,
+        "star": 1,
+        "score": 0.2369,
+        "conditions": {}
+      }
+    ]
   }
 }
