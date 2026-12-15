@@ -14488,5 +14488,62 @@
         "conditions": {}
       }
     ]
+  },
+  "20261215": {
+    "scan_time": "2026-12-15 15:12:36",
+    "stocks": [
+      {
+        "code": "sz.002467",
+        "name": "二六三",
+        "price": 6.15,
+        "buy_price": 6.15,
+        "signal_type": "gap",
+        "is_limit_up": false,
+        "pct_change": 6.22,
+        "amount": 2915000000.0,
+        "star": 3,
+        "score": 0.5083,
+        "conditions": {}
+      },
+      {
+        "code": "sh.600797",
+        "name": "浙大网新",
+        "price": 9.14,
+        "buy_price": 9.14,
+        "signal_type": "breakthrough",
+        "is_limit_up": false,
+        "pct_change": 2.24,
+        "amount": 4247999999.9999995,
+        "star": 2,
+        "score": 0.4391,
+        "conditions": {}
+      },
+      {
+        "code": "sz.000888",
+        "name": "峨眉山Ａ",
+        "price": 15.92,
+        "buy_price": 15.92,
+        "signal_type": "gap",
+        "is_limit_up": false,
+        "pct_change": 5.85,
+        "amount": 3139000000.0,
+        "star": 1,
+        "score": 0.3269,
+        "conditions": {}
+      },
+      {
+        "code": "sh.603667",
+        "name": "五洲新春",
+        "price": 61.58,
+        "buy_price": 61.58,
+        "signal_type": "breakthrough",
+        "is_limit_up": false,
+        "pct_change": 0.88,
+        "amount": 5689000000.0,
+        "star": 1,
+        "score": 0.2983,
+        "conditions": {}
+      }
+    ]
   }
 }
