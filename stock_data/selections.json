@@ -14545,5 +14545,36 @@
         "conditions": {}
       }
     ]
+  },
+  "20261216": {
+    "scan_time": "2026-12-16 16:29:14",
+    "stocks": [
+      {
+        "code": "sz.002467",
+        "name": "二六三",
+        "price": 6.77,
+        "buy_price": 6.77,
+        "signal_type": "breakthrough",
+        "is_limit_up": true,
+        "pct_change": 10.08,
+        "amount": 3034000000.0,
+        "star": 5,
+        "score": 0.752,
+        "conditions": {}
+      },
+      {
+        "code": "sz.002472",
+        "name": "双环传动",
+        "price": 49.78,
+        "buy_price": 49.78,
+        "signal_type": "breakthrough",
+        "is_limit_up": true,
+        "pct_change": 10.01,
+        "amount": 4046000000.0,
+        "star": 4,
+        "score": 0.6507,
+        "conditions": {}
+      }
+    ]
   }
 }
