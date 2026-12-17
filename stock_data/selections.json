@@ -14576,5 +14576,75 @@
         "conditions": {}
       }
     ]
+  },
+  "20261217": {
+    "scan_time": "2026-12-17 15:10:24",
+    "stocks": [
+      {
+        "code": "sz.002467",
+        "name": "二六三",
+        "price": 7.45,
+        "buy_price": 7.45,
+        "signal_type": "breakthrough",
+        "is_limit_up": true,
+        "pct_change": 10.04,
+        "amount": 2889000000.0,
+        "star": 5,
+        "score": 0.713,
+        "conditions": {}
+      },
+      {
+        "code": "sz.300224",
+        "name": "正海磁材",
+        "price": 14.93,
+        "buy_price": 14.93,
+        "signal_type": "breakthrough",
+        "is_limit_up": false,
+        "pct_change": 10.67,
+        "amount": 1614999999.9999998,
+        "star": 4,
+        "score": 0.6774,
+        "conditions": {}
+      },
+      {
+        "code": "sh.603728",
+        "name": "鸣志电器",
+        "price": 66.5,
+        "buy_price": 66.5,
+        "signal_type": "breakthrough",
+        "is_limit_up": true,
+        "pct_change": 10.01,
+        "amount": 1682999999.9999998,
+        "star": 4,
+        "score": 0.6637,
+        "conditions": {}
+      },
+      {
+        "code": "sz.002268",
+        "name": "电科网安",
+        "price": 26.02,
+        "buy_price": 26.02,
+        "signal_type": "breakthrough",
+        "is_limit_up": true,
+        "pct_change": 10.02,
+        "amount": 3172000000.0,
+        "star": 4,
+        "score": 0.6578,
+        "conditions": {}
+      },
+      {
+        "code": "sz.300369",
+        "name": "绿盟科技",
+        "price": 15.08,
+        "buy_price": 15.08,
+        "signal_type": "breakthrough",
+        "is_limit_up": false,
+        "pct_change": 12.04,
+        "amount": 2575000000.0,
+        "star": 1,
+        "score": 0.3182,
+        "conditions": {}
+      }
+    ]
   }
 }
