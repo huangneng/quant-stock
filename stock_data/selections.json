@@ -14646,5 +14646,62 @@
         "conditions": {}
       }
     ]
+  },
+  "20261218": {
+    "scan_time": "2026-12-18 15:21:37",
+    "stocks": [
+      {
+        "code": "sz.002017",
+        "name": "东信和平",
+        "price": 18.46,
+        "buy_price": 18.46,
+        "signal_type": "breakthrough",
+        "is_limit_up": true,
+        "pct_change": 10.01,
+        "amount": 1563000000.0,
+        "star": 5,
+        "score": 0.6934,
+        "conditions": {}
+      },
+      {
+        "code": "sz.002467",
+        "name": "二六三",
+        "price": 7.73,
+        "buy_price": 7.73,
+        "signal_type": "breakthrough",
+        "is_limit_up": false,
+        "pct_change": 3.76,
+        "amount": 4400000000.0,
+        "star": 3,
+        "score": 0.5096,
+        "conditions": {}
+      },
+      {
+        "code": "sz.002268",
+        "name": "电科网安",
+        "price": 27.57,
+        "buy_price": 27.57,
+        "signal_type": "gap",
+        "is_limit_up": false,
+        "pct_change": 5.96,
+        "amount": 5328000000.0,
+        "star": 1,
+        "score": 0.268,
+        "conditions": {}
+      },
+      {
+        "code": "sh.600877",
+        "name": "电科芯片",
+        "price": 14.16,
+        "buy_price": 14.16,
+        "signal_type": "breakthrough",
+        "is_limit_up": false,
+        "pct_change": 3.36,
+        "amount": 2207000000.0,
+        "star": 1,
+        "score": 0.242,
+        "conditions": {}
+      }
+    ]
   }
 }
