@@ -14703,5 +14703,75 @@
         "conditions": {}
       }
     ]
+  },
+  "20261221": {
+    "scan_time": "2026-12-21 15:20:18",
+    "stocks": [
+      {
+        "code": "sz.002045",
+        "name": "国光电器",
+        "price": 14.81,
+        "buy_price": 14.81,
+        "signal_type": "breakthrough",
+        "is_limit_up": true,
+        "pct_change": 10.03,
+        "amount": 3109000000.0,
+        "star": 4,
+        "score": 0.6157,
+        "conditions": {}
+      },
+      {
+        "code": "sh.603119",
+        "name": "浙江荣泰",
+        "price": 71.82,
+        "buy_price": 71.82,
+        "signal_type": "breakthrough",
+        "is_limit_up": true,
+        "pct_change": 10.0,
+        "amount": 1546000000.0,
+        "star": 3,
+        "score": 0.5456,
+        "conditions": {}
+      },
+      {
+        "code": "sz.300100",
+        "name": "双林股份",
+        "price": 26.28,
+        "buy_price": 26.28,
+        "signal_type": "breakthrough",
+        "is_limit_up": false,
+        "pct_change": 14.26,
+        "amount": 1604000000.0,
+        "star": 2,
+        "score": 0.4683,
+        "conditions": {}
+      },
+      {
+        "code": "sz.000721",
+        "name": "西安饮食",
+        "price": 10.83,
+        "buy_price": 10.83,
+        "signal_type": "breakthrough",
+        "is_limit_up": false,
+        "pct_change": 3.84,
+        "amount": 2109000000.0,
+        "star": 2,
+        "score": 0.4101,
+        "conditions": {}
+      },
+      {
+        "code": "sz.002017",
+        "name": "东信和平",
+        "price": 19.17,
+        "buy_price": 19.17,
+        "signal_type": "breakthrough",
+        "is_limit_up": false,
+        "pct_change": 3.85,
+        "amount": 2470000000.0,
+        "star": 1,
+        "score": 0.2817,
+        "conditions": {}
+      }
+    ]
   }
 }
