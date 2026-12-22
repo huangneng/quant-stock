@@ -14773,5 +14773,49 @@
         "conditions": {}
       }
     ]
+  },
+  "20261222": {
+    "scan_time": "2026-12-22 15:50:02",
+    "stocks": [
+      {
+        "code": "sz.002368",
+        "name": "太极股份",
+        "price": 17.07,
+        "buy_price": 17.07,
+        "signal_type": "gap",
+        "is_limit_up": false,
+        "pct_change": 8.38,
+        "amount": 2172000000.0,
+        "star": 3,
+        "score": 0.5043,
+        "conditions": {}
+      },
+      {
+        "code": "sz.000888",
+        "name": "峨眉山Ａ",
+        "price": 17.26,
+        "buy_price": 17.26,
+        "signal_type": "breakthrough",
+        "is_limit_up": false,
+        "pct_change": 4.86,
+        "amount": 2676000000.0,
+        "star": 1,
+        "score": 0.2864,
+        "conditions": {}
+      },
+      {
+        "code": "sh.603051",
+        "name": "鹿山新材",
+        "price": 36.76,
+        "buy_price": 36.76,
+        "signal_type": "breakthrough",
+        "is_limit_up": false,
+        "pct_change": 3.87,
+        "amount": 1508000000.0,
+        "star": 1,
+        "score": 0.1769,
+        "conditions": {}
+      }
+    ]
   }
 }
