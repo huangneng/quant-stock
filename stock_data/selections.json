@@ -14817,5 +14817,36 @@
         "conditions": {}
       }
     ]
+  },
+  "20261223": {
+    "scan_time": "2026-12-23 15:11:15",
+    "stocks": [
+      {
+        "code": "sz.000795",
+        "name": "英洛华",
+        "price": 10.09,
+        "buy_price": 10.09,
+        "signal_type": "breakthrough",
+        "is_limit_up": true,
+        "pct_change": 10.03,
+        "amount": 1590000000.0,
+        "star": 3,
+        "score": 0.542,
+        "conditions": {}
+      },
+      {
+        "code": "sh.603712",
+        "name": "七一二",
+        "price": 14.18,
+        "buy_price": 14.18,
+        "signal_type": "breakthrough",
+        "is_limit_up": false,
+        "pct_change": 2.6,
+        "amount": 1611000000.0,
+        "star": 2,
+        "score": 0.3785,
+        "conditions": {}
+      }
+    ]
   }
 }
