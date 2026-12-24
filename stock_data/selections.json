@@ -14848,5 +14848,127 @@
         "conditions": {}
       }
     ]
+  },
+  "20261224": {
+    "scan_time": "2026-12-24 15:18:23",
+    "stocks": [
+      {
+        "code": "sz.000700",
+        "name": "模塑科技",
+        "price": 21.45,
+        "buy_price": 21.45,
+        "signal_type": "breakthrough",
+        "is_limit_up": true,
+        "pct_change": 10.0,
+        "amount": 1693000000.0,
+        "star": 4,
+        "score": 0.6226,
+        "conditions": {}
+      },
+      {
+        "code": "sz.000573",
+        "name": "粤宏远Ａ",
+        "price": 7.36,
+        "buy_price": 7.36,
+        "signal_type": "gap",
+        "is_limit_up": false,
+        "pct_change": 9.04,
+        "amount": 1757000000.0,
+        "star": 3,
+        "score": 0.5429,
+        "conditions": {}
+      },
+      {
+        "code": "sz.000795",
+        "name": "英洛华",
+        "price": 10.62,
+        "buy_price": 10.62,
+        "signal_type": "breakthrough",
+        "is_limit_up": false,
+        "pct_change": 5.25,
+        "amount": 2205000000.0,
+        "star": 3,
+        "score": 0.5365,
+        "conditions": {}
+      },
+      {
+        "code": "sz.300674",
+        "name": "宇信科技",
+        "price": 22.7,
+        "buy_price": 22.7,
+        "signal_type": "breakthrough",
+        "is_limit_up": false,
+        "pct_change": 15.52,
+        "amount": 3101000000.0,
+        "star": 3,
+        "score": 0.5303,
+        "conditions": {}
+      },
+      {
+        "code": "sz.002472",
+        "name": "双环传动",
+        "price": 56.9,
+        "buy_price": 56.9,
+        "signal_type": "breakthrough",
+        "is_limit_up": true,
+        "pct_change": 9.99,
+        "amount": 2772000000.0,
+        "star": 3,
+        "score": 0.5289,
+        "conditions": {}
+      },
+      {
+        "code": "sz.300953",
+        "name": "震裕科技",
+        "price": 120.25,
+        "buy_price": 120.25,
+        "signal_type": "gap",
+        "is_limit_up": false,
+        "pct_change": 17.88,
+        "amount": 2698000000.0,
+        "star": 3,
+        "score": 0.5267,
+        "conditions": {}
+      },
+      {
+        "code": "sz.002017",
+        "name": "东信和平",
+        "price": 20.88,
+        "buy_price": 20.88,
+        "signal_type": "breakthrough",
+        "is_limit_up": true,
+        "pct_change": 10.01,
+        "amount": 2190000000.0,
+        "star": 3,
+        "score": 0.5215,
+        "conditions": {}
+      },
+      {
+        "code": "sz.002086",
+        "name": "东方海洋",
+        "price": 7.61,
+        "buy_price": 7.61,
+        "signal_type": "breakthrough",
+        "is_limit_up": true,
+        "pct_change": 9.97,
+        "amount": 5043000000.0,
+        "star": 3,
+        "score": 0.5204,
+        "conditions": {}
+      },
+      {
+        "code": "sz.300100",
+        "name": "双林股份",
+        "price": 28.8,
+        "buy_price": 28.8,
+        "signal_type": "breakthrough",
+        "is_limit_up": false,
+        "pct_change": 11.03,
+        "amount": 1513000000.0,
+        "star": 2,
+        "score": 0.4147,
+        "conditions": {}
+      }
+    ]
   }
 }
