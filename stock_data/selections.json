@@ -14970,5 +14970,88 @@
         "conditions": {}
       }
     ]
+  },
+  "20261225": {
+    "scan_time": "2026-12-25 15:10:24",
+    "stocks": [
+      {
+        "code": "sz.002439",
+        "name": "启明星辰",
+        "price": 17.41,
+        "buy_price": 17.41,
+        "signal_type": "breakthrough",
+        "is_limit_up": true,
+        "pct_change": 9.98,
+        "amount": 2304000000.0,
+        "star": 4,
+        "score": 0.6298,
+        "conditions": {}
+      },
+      {
+        "code": "sz.000837",
+        "name": "秦川机床",
+        "price": 13.29,
+        "buy_price": 13.29,
+        "signal_type": "gap",
+        "is_limit_up": false,
+        "pct_change": 6.92,
+        "amount": 2612000000.0,
+        "star": 2,
+        "score": 0.4585,
+        "conditions": {}
+      },
+      {
+        "code": "sz.002017",
+        "name": "东信和平",
+        "price": 21.0,
+        "buy_price": 21.0,
+        "signal_type": "breakthrough",
+        "is_limit_up": false,
+        "pct_change": 0.57,
+        "amount": 3202000000.0000005,
+        "star": 2,
+        "score": 0.43,
+        "conditions": {}
+      },
+      {
+        "code": "sz.000888",
+        "name": "峨眉山Ａ",
+        "price": 19.83,
+        "buy_price": 19.83,
+        "signal_type": "gap",
+        "is_limit_up": false,
+        "pct_change": 7.42,
+        "amount": 2562000000.0,
+        "star": 1,
+        "score": 0.3573,
+        "conditions": {}
+      },
+      {
+        "code": "sz.000026",
+        "name": "飞亚达",
+        "price": 32.89,
+        "buy_price": 32.89,
+        "signal_type": "gap",
+        "is_limit_up": false,
+        "pct_change": 6.1,
+        "amount": 1682999999.9999998,
+        "star": 1,
+        "score": 0.3307,
+        "conditions": {}
+      },
+      {
+        "code": "sz.000700",
+        "name": "模塑科技",
+        "price": 21.56,
+        "buy_price": 21.56,
+        "signal_type": "breakthrough",
+        "is_limit_up": false,
+        "pct_change": 0.51,
+        "amount": 2335000000.0,
+        "star": 1,
+        "score": 0.2816,
+        "conditions": {}
+      }
+    ]
   }
 }
