@@ -15053,5 +15053,62 @@
         "conditions": {}
       }
     ]
+  },
+  "20261228": {
+    "scan_time": "2026-12-28 15:10:26",
+    "stocks": [
+      {
+        "code": "sz.000837",
+        "name": "秦川机床",
+        "price": 14.62,
+        "buy_price": 14.62,
+        "signal_type": "breakthrough",
+        "is_limit_up": true,
+        "pct_change": 10.01,
+        "amount": 2777000000.0,
+        "star": 4,
+        "score": 0.6341,
+        "conditions": {}
+      },
+      {
+        "code": "sz.002212",
+        "name": "天融信",
+        "price": 9.32,
+        "buy_price": 9.32,
+        "signal_type": "breakthrough",
+        "is_limit_up": true,
+        "pct_change": 10.04,
+        "amount": 2406000000.0,
+        "star": 2,
+        "score": 0.4338,
+        "conditions": {}
+      },
+      {
+        "code": "sz.002439",
+        "name": "启明星辰",
+        "price": 17.6,
+        "buy_price": 17.6,
+        "signal_type": "breakthrough",
+        "is_limit_up": false,
+        "pct_change": 1.09,
+        "amount": 4142000000.0,
+        "star": 1,
+        "score": 0.2786,
+        "conditions": {}
+      },
+      {
+        "code": "sh.603232",
+        "name": "格尔软件",
+        "price": 25.5,
+        "buy_price": 25.5,
+        "signal_type": "breakthrough",
+        "is_limit_up": false,
+        "pct_change": 3.57,
+        "amount": 2077000000.0,
+        "star": 1,
+        "score": 0.1601,
+        "conditions": {}
+      }
+    ]
   }
 }
