@@ -15110,5 +15110,101 @@
         "conditions": {}
       }
     ]
+  },
+  "20261229": {
+    "scan_time": "2026-12-29 15:12:50",
+    "stocks": [
+      {
+        "code": "sz.000837",
+        "name": "秦川机床",
+        "price": 16.08,
+        "buy_price": 16.08,
+        "signal_type": "breakthrough",
+        "is_limit_up": true,
+        "pct_change": 9.99,
+        "amount": 3877000000.0000005,
+        "star": 5,
+        "score": 0.7688,
+        "conditions": {}
+      },
+      {
+        "code": "sh.688561",
+        "name": "奇安信",
+        "price": 37.62,
+        "buy_price": 37.62,
+        "signal_type": "breakthrough",
+        "is_limit_up": true,
+        "pct_change": 20.0,
+        "amount": 2386000000.0,
+        "star": 5,
+        "score": 0.7492,
+        "conditions": {}
+      },
+      {
+        "code": "sz.000795",
+        "name": "英洛华",
+        "price": 11.69,
+        "buy_price": 11.69,
+        "signal_type": "breakthrough",
+        "is_limit_up": true,
+        "pct_change": 9.97,
+        "amount": 2458000000.0,
+        "star": 5,
+        "score": 0.7057,
+        "conditions": {}
+      },
+      {
+        "code": "sz.002212",
+        "name": "天融信",
+        "price": 10.25,
+        "buy_price": 10.25,
+        "signal_type": "breakthrough",
+        "is_limit_up": true,
+        "pct_change": 9.98,
+        "amount": 2277000000.0,
+        "star": 4,
+        "score": 0.6858,
+        "conditions": {}
+      },
+      {
+        "code": "sz.000888",
+        "name": "峨眉山Ａ",
+        "price": 23.38,
+        "buy_price": 23.38,
+        "signal_type": "breakthrough",
+        "is_limit_up": true,
+        "pct_change": 10.02,
+        "amount": 2909000000.0,
+        "star": 4,
+        "score": 0.6714,
+        "conditions": {}
+      },
+      {
+        "code": "sz.002439",
+        "name": "启明星辰",
+        "price": 19.36,
+        "buy_price": 19.36,
+        "signal_type": "breakthrough",
+        "is_limit_up": true,
+        "pct_change": 10.0,
+        "amount": 1621000000.0,
+        "star": 4,
+        "score": 0.6459,
+        "conditions": {}
+      },
+      {
+        "code": "sz.300369",
+        "name": "绿盟科技",
+        "price": 17.79,
+        "buy_price": 17.79,
+        "signal_type": "breakthrough",
+        "is_limit_up": false,
+        "pct_change": 13.97,
+        "amount": 2763000000.0,
+        "star": 1,
+        "score": 0.3414,
+        "conditions": {}
+      }
+    ]
   }
 }
