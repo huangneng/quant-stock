@@ -15206,5 +15206,49 @@
         "conditions": {}
       }
     ]
+  },
+  "20261230": {
+    "scan_time": "2026-12-30 15:11:05",
+    "stocks": [
+      {
+        "code": "sz.002439",
+        "name": "启明星辰",
+        "price": 21.3,
+        "buy_price": 21.3,
+        "signal_type": "breakthrough",
+        "is_limit_up": true,
+        "pct_change": 10.02,
+        "amount": 5730000000.0,
+        "star": 4,
+        "score": 0.63,
+        "conditions": {}
+      },
+      {
+        "code": "sh.688561",
+        "name": "奇安信",
+        "price": 39.54,
+        "buy_price": 39.54,
+        "signal_type": "breakthrough",
+        "is_limit_up": false,
+        "pct_change": 5.1,
+        "amount": 2795000000.0,
+        "star": 3,
+        "score": 0.5114,
+        "conditions": {}
+      },
+      {
+        "code": "sz.002212",
+        "name": "天融信",
+        "price": 10.43,
+        "buy_price": 10.43,
+        "signal_type": "breakthrough",
+        "is_limit_up": false,
+        "pct_change": 1.76,
+        "amount": 6108000000.0,
+        "star": 2,
+        "score": 0.367,
+        "conditions": {}
+      }
+    ]
   }
 }
